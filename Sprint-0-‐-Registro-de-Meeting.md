@@ -5,6 +5,7 @@ Realizamos la primera reunión después de las vacaciones, se realizó la presen
 Se comenzó con la documentación del proyecto 
  
 **27/04/24 - Reunión**
+
 Se realiza reunión con los integrantes del equipo y se conversan los siguientes ítems:
 
 Repositorio y proyecto en general: 
