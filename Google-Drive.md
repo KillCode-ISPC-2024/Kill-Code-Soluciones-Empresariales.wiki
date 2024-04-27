@@ -1,0 +1,1 @@
+En éste espacio se comparten los recursos relacionados a documentos y archivos externos que forman parte del proyecto
