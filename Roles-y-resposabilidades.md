@@ -8,9 +8,9 @@ En el equipo de desarrollo de la aplicación Order Tablet, cada miembro desempe�
 **Ignacio Carnero**:  
 
 
-Roles: SCRUM Master, Desarrollo (DEV).
-Responsabilidades:
-Coordinar y liderar las actividades de desarrollo siguiendo la metodología SCRUM.
+Roles: SCRUM Master, Desarrollo (DEV).  
+Responsabilidades:  
+Coordinar y liderar las actividades de desarrollo siguiendo la metodología SCRUM.  
 Colaborar estrechamente con el equipo de desarrollo para garantizar la implementación adecuada del diseño.
 Desarrollar funcionalidades de la aplicación según los requisitos especificados.
 
