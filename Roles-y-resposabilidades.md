@@ -1,9 +1,12 @@
 ## Roles y Responsabilidades
 
-En el equipo de desarrollo de la aplicación Order Tablet, cada miembro desempeña un papel fundamental para garantizar el éxito del proyecto utilizando el marco de trabajo de Scrum y el Ciclo de Desarrollo de Software. Aunque algunos miembros tienen experiencia en ciertas áreas, se ha optado por una distribución equitativa de roles para maximizar el aprendizaje y la colaboración. Sobre todo valoramos ser un equipo multifuncional y autogestionado en su trabajo.
-Los roles y responsabilidades de cada miembro son los siguientes:
+En el equipo de desarrollo de la aplicación Order Tablet, cada miembro desempeña un papel fundamental para garantizar el éxito del proyecto utilizando el marco de trabajo de Scrum y el Ciclo de Desarrollo de Software. Aunque algunos miembros tienen experiencia en ciertas áreas, se ha optado por una distribución equitativa de roles para maximizar el aprendizaje y la colaboración. Sobre todo valoramos ser un equipo multifuncional y autogestionado en su trabajo.  
 
-**Ignacio Carnero**:
+Los roles y responsabilidades de cada miembro son los siguientes:  
+
+
+**Ignacio Carnero**:  
+
 
 Roles: SCRUM Master, Desarrollo (DEV).
 Responsabilidades:
