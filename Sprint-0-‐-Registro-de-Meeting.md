@@ -19,6 +19,7 @@ App web:
 - Modificar carrito de compras, agregar un botón que permita la descarga de archivo APK de App Android, después del pago de licencia.
 - Mapa de sitio proyecto angular
 
+
 App android:
 - Revisar botones de volver atrás, necesitamos un botón que lleve a la configuración de la app y sea accesible por control de cuentas
 - Posibilidad de configuración de mesas y categorías (en desarrollo)
