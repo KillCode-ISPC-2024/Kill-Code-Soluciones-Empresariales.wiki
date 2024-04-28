@@ -21,6 +21,7 @@ App web:
 
 App android:
 - Revisar botones de volver atrás, necesitamos un botón que lleve a la configuración de la app y sea accesible por control de cuentas
-- posibilidad de configuración de mesas y categorías (en desarrollo)
-- reordenamiento de vistas iniciales
-- falta crud generar pedido
+- Posibilidad de configuración de mesas y categorías (en desarrollo)
+- Reordenamiento de vistas iniciales
+- Falta crud generar pedido
+- Rediseño de la vista del Login
