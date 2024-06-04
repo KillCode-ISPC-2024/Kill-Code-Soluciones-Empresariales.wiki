@@ -3,6 +3,7 @@
 Accede al siguiente enlace para ver los resultados de los casos de prueba realizados en la aplicación web: [Documento Testing E-commerce](https://docs.google.com/document/d/1yzZnxPlhNOz_XIP0Xyhx0PP5w-jtqRswF-MqgaxoGWs/edit?usp=sharing)
 
 Test Cases realizados:
+
 **1. Inicio de sesión de usuario: Passed**
 Resultados:
 Cuando el usuario inicia sesión con el login correcto se redirige al dashboard. En el header se muestra el mensaje de bienvenida con el nombre del usuario. OK 🟢
