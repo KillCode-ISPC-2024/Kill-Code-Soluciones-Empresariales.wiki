@@ -19,7 +19,23 @@ El alta de empleados se realiza exitosamente. OK 🟢
 Resultados:
 La visualización de la información completa del empleado se realiza exitosamente desde el dashboard. OK 🟢
 
-4. Agregar y eliminar Servicios - carrito de compras: Passed
-5. Realizar pago - carrito de compras: Passed
-6. Realizar pago (sin servicio) - carrito de compras: Passed
-7. Realizar pago con código de producto - carrito de compras: Passed
+**4. Agregar y eliminar Servicios - carrito de compras: Passed**
+
+Resultados:
+Cuando se seleccionan uno o más servicios a comprar se van agregando al carrito de compras y la información previa a realizar el pago es verificable por el usuario. Además el usuario puede eliminar uno de los servicios previamente seleccionados en el carrito de compras antes de realizar el pago. OK 🟢
+
+
+**5. Realizar pago - carrito de compras: Passed**
+
+Resultados:
+El cliente, previo a realiza el pago del Servicio por adquirir, es informado sobre las tarjetas aceptadas, los datos obligatorios, el importe subtotal y el total (iva incluido). OK 🟢
+
+**6. Realizar pago (sin servicio) - carrito de compras: Passed**
+
+Resultados:
+El caso de prueba tiene como objetivo verificar que el cliente no puede realizar un pago si no ha seleccionado el servicio que desea adquirir. OK 🟢
+
+**7. Realizar pago con código de producto - carrito de compras: Passed**
+
+Resultados:
+El caso de prueba tiene como objetivo verificar que el cliente puede realizar una compra utilizando un código de producto, tipo token, que a futuro permitirá realizar pagos con códigos de descuentos. OK 🟢
