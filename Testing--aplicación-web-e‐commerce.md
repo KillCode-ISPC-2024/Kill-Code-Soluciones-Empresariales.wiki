@@ -5,6 +5,7 @@ Accede al siguiente enlace para ver los resultados de los casos de prueba realiz
 Test Cases realizados:
 
 **1. Inicio de sesión de usuario**
+
 Resultados:
 Cuando el usuario inicia sesión con el login correcto se redirige al dashboard. En el header se muestra el mensaje de bienvenida con el nombre del usuario. Passed OK 🟢
 
