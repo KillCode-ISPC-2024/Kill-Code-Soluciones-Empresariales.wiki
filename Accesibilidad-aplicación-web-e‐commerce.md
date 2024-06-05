@@ -1,0 +1,1 @@
+**Accesibilidad - verificación de la aplicación Web e-commerce**
