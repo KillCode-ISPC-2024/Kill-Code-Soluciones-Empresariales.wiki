@@ -36,5 +36,5 @@ Los formularios muestran mensajes de alerta que informan al usuario si el campo 
 
 **7. Verificación de contraste**
 
-Resultados
+Resultados:
 La relación de contraste entre el color de primer plano y el color de fondo es correcta, resultando accesible y permitiendo una fácil visualización para el usuario  OK 🟢
