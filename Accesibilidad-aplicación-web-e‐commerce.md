@@ -33,3 +33,8 @@ Los formularios cuentan con campos con texto precargado a modo de ejemplo que ay
 
 Resultados: 
 Los formularios muestran mensajes de alerta que informan al usuario si el campo debe ser completado obligatoriamente, el tipo de dato (alfabético, numérico) y el formato. Además cuando se detecta un valor no válido ingresado en el campo ésto también es alertado. OK 🟢
+
+**7. Verificación de contraste**
+
+Resultados
+La relación de contraste entre el color de primer plano y el color de fondo es correcta, resultando accesible y permitiendo una fácil visualización para el usuario  OK 🟢
