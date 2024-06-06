@@ -2,7 +2,7 @@
 
 Accede al siguiente enlace para ver los resultados y pasos de la ejecución de las verificaciones de accesibilidad realizadas en la aplicación web: [Documento Accesibilidad E-commerce](https://docs.google.com/document/d/1LZ0CPsqrYU0YmQdQUEHPSm4MpDvsKfNhByKVFm19RPA/edit?usp=sharing)
 
-Resumen de las verificaciones de accesibilidad realizadas:
+# Resumen de las verificaciones de accesibilidad realizadas
 
 **1. Navegación con teclado**
 
