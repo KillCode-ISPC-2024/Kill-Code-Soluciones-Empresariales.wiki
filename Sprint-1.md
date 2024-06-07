@@ -20,6 +20,7 @@ Realizamos la tercer reunion en la cual asimilamos los puntos del sprint 0 que q
 # RETROSPECTIVE
 - Devolucion con Viviana, y puntos a tener en cuenta para el siguiente sprint:
 - Organizar issues atras de milestone segun corresponda por sprint
+-Documentar en las ceremonias las planning y los review
 -Los demas puntos estuvieron logrados
 
 
