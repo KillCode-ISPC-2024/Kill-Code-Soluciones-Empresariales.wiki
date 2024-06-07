@@ -5,6 +5,9 @@
 - Actualizar el documento de proyecto [IEEE830]
 - Resolver los bugs del login en la web
 
+### Reuniones de equipo 17/05/2024
+-Definimos las tereas pendientes, dividimos tareas y sumamos los pendientes a la entrega de este sprint
+
 ### Puntos para este sprint:
 
 
