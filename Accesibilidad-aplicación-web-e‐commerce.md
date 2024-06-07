@@ -2,6 +2,10 @@
 
 Accede al siguiente enlace para ver los resultados y pasos de la ejecución de las verificaciones de accesibilidad realizadas en la aplicación web: [Documento Accesibilidad E-commerce](https://docs.google.com/document/d/1LZ0CPsqrYU0YmQdQUEHPSm4MpDvsKfNhByKVFm19RPA/edit?usp=sharing)
 
+
+# Diagramas DER(PYTHON-DJANGO) - MAPA DE SITIO - PARA LA APLICACION WEB
+https://github.com/KillCode-ISPC-2024/E-COMMERCE-ISPC-KILL-CODE-FORK/tree/22228ed845b6f21728a18d4bc4c21d1735962ebe/documentation/Diagramas 
+
 # Resumen de las verificaciones de accesibilidad realizadas
 
 **1. Navegación con teclado**
