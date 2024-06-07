@@ -17,7 +17,7 @@ Realizamos la tercer reunion en la cual asimilamos los puntos del sprint 0 que q
 - Registro y login de usuarios mediante el acceso a los datos de la DB
 - CRUD de productos y/o servicios
 
-#RETROSPECTIVE
+# RETROSPECTIVE
 - Devolucion con Viviana, y puntos a tener en cuenta para el siguiente sprint:
 - Organizar issues atras de milestone segun corresponda por sprint
 -Los demas puntos estuvieron logrados
