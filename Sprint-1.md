@@ -2,6 +2,8 @@
 
 Realizamos la tercer reunion en la cual asimilamos los puntos del sprint 0 que quedaron pendientes y dividimos tareas para dejarlos listo ara le cierre de este nuevo sprint... 
 
+# Cierre de este sprint 15/05/24
+
 # Puntos a resolver del sprint 0
 - Disponibilizar el tablero KANBAN, para que quede "Público" ya que en el cierre del sprint anterior estaba como "Privado".
 - Generar MILESTONES con fechas de inicio y cierre.
