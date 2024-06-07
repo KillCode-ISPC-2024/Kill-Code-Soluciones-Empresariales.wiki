@@ -5,8 +5,11 @@
 - Actualizar el documento de proyecto [IEEE830]
 - Resolver los bugs del login en la web
 
-### Reuniones de equipo 17/05/2024
+### Reunion de equipo 17/05/2024
 -Definimos las tereas pendientes, dividimos tareas y sumamos los pendientes a la entrega de este sprint
+
+### Reunion de equipo 27/05/2024
+-Se comento las fallas y las actualizaciones de la app movil, se eliminaron algunas vistas para mejorar la accesibilidad de la app, se incorporo la funcionabilidad de cerrar la sesión y mantener la sesión iniciada cuando se minimiza la app
 
 ### Puntos para este sprint:
 
